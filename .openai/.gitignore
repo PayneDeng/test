@@ -1,0 +1,20 @@
+
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.openai/
+
+# Build files
+dist/
+build/
+.next/
+.vinext/
+.wrangler/
+*.tsbuildinfo
+
+# macOS
+.DS_Store
